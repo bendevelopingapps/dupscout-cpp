@@ -1,0 +1,12 @@
+name: Build and test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: make test
+      - run: make
+      - run: ./build/dupscout examples/demo-files --json proof/duplicates.json

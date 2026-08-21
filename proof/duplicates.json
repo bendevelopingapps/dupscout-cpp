@@ -1,0 +1,9 @@
+{
+  "files_scanned": 4,
+  "bytes_scanned": 223,
+  "reclaimable_bytes": 110,
+  "duplicate_groups": [
+    {"file_size": 55, "files": ["dupscout-cpp/examples/demo-files/copies/report-backup.txt", "dupscout-cpp/examples/demo-files/copies/report-second-copy.txt", "dupscout-cpp/examples/demo-files/original/report.txt"]}
+  ],
+  "warnings": []
+}
